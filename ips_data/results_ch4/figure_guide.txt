@@ -1,0 +1,13 @@
+figure | section | shows | table
+fig01 signals waveform spectrum  | 4.2 | shape and frequency content of A-D            | sheet fig01 signals
+fig02 S3 geometry bars           | 4.3 | nominal vs tape vs fitted beacon positions    | sheet fig02 geometry S3
+fig03 S3 error vectors           | 4.3 | error arrows x10, nominal vs fitted geometry  | sheet fig02 geometry S3
+fig04 S4 cdf signals             | 4.5 | fraction of points below an error, A-D        | sheet fig04-05 signals accuracy
+fig05 S4 error maps              | 4.4 | error at each of the 25 points, per signal    | sheet all points
+fig06 method comparison          | 4.6 | RMSE after each processing step (log scale)   | sheet fig06-07 methods
+fig07 cdf methods                | 4.6 | same as fig06 as CDF, signals A and D         | sheet fig06-07 methods
+fig08 beacons 3vs4               | 4.7 | 4 beacons vs each set of 3                    | sheet beacons
+fig09 clutter bars               | 4.8 | no objects / plastic / boxes, same 6 points   | sheet clutter
+fig10 ranging error vs distance  | 4.2 | distance error per beacon vs distance         | sheet fig10-11 ranging
+fig11 snr vs distance            | 4.2 | signal-to-noise ratio per beacon vs distance  | sheet fig10-11 ranging
+fig12 noise test                 | 4.6 | envelope (M4) vs matched filter (M6) with noise| sheet fig12 noise test

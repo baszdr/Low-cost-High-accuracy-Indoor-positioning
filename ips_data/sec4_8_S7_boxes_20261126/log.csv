@@ -1,0 +1,23 @@
+file,time,signal,x_m,y_m,temp_C,bursts,note
+C:\Users\Public\ips_data\S7_20261126\S7_sigA_calib.mat,26-Nov-2026 17:11:31,A,0.500,0.500,22.0,50,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigD_calib.mat,26-Nov-2026 17:11:50,D,0.500,0.500,22.0,50,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigA_x050_y050.mat,26-Nov-2026 17:13:20,A,0.500,0.500,22.0,20,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigD_x050_y050.mat,26-Nov-2026 17:13:30,D,0.500,0.500,22.0,20,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigD_x050_y025.mat,26-Nov-2026 17:14:22,D,0.500,0.250,22.0,20,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigA_x050_y025.mat,26-Nov-2026 17:14:31,A,0.500,0.250,22.0,20,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigA_x025_y025.mat,26-Nov-2026 17:16:04,A,0.250,0.250,22.0,20,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigD_x025_y025.mat,26-Nov-2026 17:16:12,D,0.250,0.250,22.0,20,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigD_x050_y025_r2.mat,26-Nov-2026 17:16:57,D,0.500,0.250,22.0,20,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigA_x050_y025_r2.mat,26-Nov-2026 17:17:05,A,0.500,0.250,22.0,20,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigA_x025_y050.mat,26-Nov-2026 17:17:37,A,0.250,0.500,22.0,20,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigD_x025_y050.mat,26-Nov-2026 17:17:45,D,0.250,0.500,22.0,20,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigD_x075_y050.mat,26-Nov-2026 17:18:18,D,0.750,0.500,22.0,20,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigA_x075_y050.mat,26-Nov-2026 17:18:26,A,0.750,0.500,22.0,20,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigA_x050_y075.mat,26-Nov-2026 17:19:09,A,0.500,0.750,22.0,20,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigD_x050_y075.mat,26-Nov-2026 17:19:16,D,0.500,0.750,22.0,20,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigD_x050_y050_r2.mat,26-Nov-2026 17:19:43,D,0.500,0.500,22.0,20,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigA_x050_y050_r2.mat,26-Nov-2026 17:19:51,A,0.500,0.500,22.0,20,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigA_x000_y050.mat,26-Nov-2026 17:20:10,A,0.000,0.500,22.0,20,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigD_x000_y050.mat,26-Nov-2026 17:20:17,D,0.000,0.500,22.0,20,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigD_x100_y050.mat,26-Nov-2026 17:21:01,D,1.000,0.500,22.0,20,clutter cardboard
+C:\Users\Public\ips_data\S7_20261126\S7_sigA_x100_y050.mat,26-Nov-2026 17:21:08,A,1.000,0.500,22.0,20,clutter cardboard

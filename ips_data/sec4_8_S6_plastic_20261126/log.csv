@@ -1,0 +1,19 @@
+file,time,signal,x_m,y_m,temp_C,bursts,note
+C:\Users\Public\ips_data\S6_20261126\S6_sigA_calib.mat,26-Nov-2026 16:42:03,A,0.500,0.500,22.0,50,clutter plastic
+C:\Users\Public\ips_data\S6_20261126\S6_sigD_calib.mat,26-Nov-2026 16:42:22,D,0.500,0.500,22.0,50,clutter plastic
+C:\Users\Public\ips_data\S6_20261126\S6_sigA_x050_y050.mat,26-Nov-2026 16:48:48,A,0.500,0.500,22.0,20,clutter plastic
+C:\Users\Public\ips_data\S6_20261126\S6_sigD_x050_y050.mat,26-Nov-2026 16:49:00,D,0.500,0.500,22.0,20,clutter plastic
+C:\Users\Public\ips_data\S6_20261126\S6_sigD_x050_y025.mat,26-Nov-2026 16:50:53,D,0.500,0.250,22.0,20,clutter plastic
+C:\Users\Public\ips_data\S6_20261126\S6_sigA_x050_y025.mat,26-Nov-2026 16:51:01,A,0.500,0.250,22.0,20,clutter plastic
+C:\Users\Public\ips_data\S6_20261126\S6_sigA_x025_y050.mat,26-Nov-2026 16:52:14,A,0.250,0.500,22.0,20,clutter plastic
+C:\Users\Public\ips_data\S6_20261126\S6_sigD_x025_y050.mat,26-Nov-2026 16:52:22,D,0.250,0.500,22.0,20,clutter plastic
+C:\Users\Public\ips_data\S6_20261126\S6_sigD_x075_y050.mat,26-Nov-2026 16:54:00,D,0.750,0.500,22.0,20,clutter plastic
+C:\Users\Public\ips_data\S6_20261126\S6_sigA_x075_y050.mat,26-Nov-2026 16:54:08,A,0.750,0.500,22.0,20,clutter plastic
+C:\Users\Public\ips_data\S6_20261126\S6_sigA_x050_y075.mat,26-Nov-2026 16:54:56,A,0.500,0.750,22.0,20,clutter plastic
+C:\Users\Public\ips_data\S6_20261126\S6_sigD_x050_y075.mat,26-Nov-2026 16:55:04,D,0.500,0.750,22.0,20,clutter plastic
+C:\Users\Public\ips_data\S6_20261126\S6_sigD_x000_y050.mat,26-Nov-2026 16:56:06,D,0.000,0.500,22.0,20,clutter plastic
+C:\Users\Public\ips_data\S6_20261126\S6_sigA_x000_y050.mat,26-Nov-2026 16:56:14,A,0.000,0.500,22.0,20,clutter plastic
+C:\Users\Public\ips_data\S6_20261126\S6_sigA_x100_y050.mat,26-Nov-2026 16:57:02,A,1.000,0.500,22.0,20,clutter plastic
+C:\Users\Public\ips_data\S6_20261126\S6_sigD_x100_y050.mat,26-Nov-2026 16:57:10,D,1.000,0.500,22.0,20,clutter plastic
+C:\Users\Public\ips_data\S6_20261126\S6_sigD_x100_y050_r2.mat,26-Nov-2026 16:59:14,D,1.000,0.500,22.0,20,clutter plastic
+C:\Users\Public\ips_data\S6_20261126\S6_sigA_x100_y050_r2.mat,26-Nov-2026 16:59:22,A,1.000,0.500,22.0,20,clutter plastic

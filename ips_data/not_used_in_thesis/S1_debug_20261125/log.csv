@@ -1,0 +1,4 @@
+file,time,signal,x_m,y_m,temp_C,bursts,note
+C:\Users\Public\ips_data\S1_20261125\S1_sigA_calib.mat,25-Nov-2026 18:59:53,A,0.500,0.500,22.0,50,c
+C:\Users\Public\ips_data\S1_20261125\S1_sigA_calib_r2.mat,25-Nov-2026 19:07:14,A,0.500,0.500,22.0,50,
+C:\Users\Public\ips_data\S1_20261125\S1_sigA_x000_y000.mat,25-Nov-2026 19:13:45,A,0.000,0.000,22.0,20,
